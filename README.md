@@ -2,7 +2,13 @@
 
 > University exam platform for running controlled online assessments with role-based administration and secure student data handling.
 
-![Architecture overview](docs/architecture.svg)
+![FaceQuiz product screenshot](docs/screenshot.png)
+
+## Screenshots
+
+| Welcome / exam instructions | Google-auth entry screen |
+|---|---|
+| ![FaceQuiz welcome and exam instructions](docs/screenshots/welcome.png) | ![FaceQuiz login screen](docs/screenshots/login.png) |
 
 ## The problem
 
@@ -17,7 +23,9 @@ Universities need online exams that are more controlled than generic forms and s
 
 ## Architecture
 
-Nuxt SPA frontend communicates with a FastAPI API. The backend handles authentication, exam/session logic, role permissions, encrypted fields, and storage integration for uploaded assets. The public app is available at https://face-quiz.netlify.app/.
+Nuxt SPA frontend communicates with a FastAPI API. The backend handles authentication, exam/session logic, role permissions, encrypted fields, and storage integration for uploaded assets.
+
+![Architecture overview](docs/architecture.svg)
 
 ## Stack
 
